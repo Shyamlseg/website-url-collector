@@ -1,0 +1,201 @@
+﻿run_date,seed_set,queue_no,company_url,discovered_links,pages_processed,captured_pages,other_html_pages,failed_pages,skipped_pages,blocked_http,remaining_links,stop_reason,status,status_reason,run_id
+2026-12-09 07:41:10 UTC,seeds_1,1,https://www.rakbank.ae/,92,86,0,80,3,3,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,2,https://kps.com.my | www.kps.com.my/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,3,https://www.endeavourmining.com/,196,120,0,44,26,50,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,4,https://www.crowncork.com/,188,94,0,0,93,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=93, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,5,https://www.kbs.co.th/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,6,https://alt.co.th/,93,48,0,3,29,16,29,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,7,https://annual-report.piraeusholdings.gr | www.piraeusholdings.gr/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,8,https://www.bridgepoint.eu/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,9,https://ir.melisron.co.il | www.melisron.co.il/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,10,https://www.civilengineering.co.th/,72,71,11,59,0,1,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,11,https://www.heliostowers.com/,154,130,12,82,0,24,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,12,https://investor.assetfive.co.th | www.assetfive.co.th/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,13,https://www.westfraser.com/,218,109,0,0,0,109,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,14,https://blog.equinix.com | investor.equinix.com | sustainability.equinix.com | www.equinix.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,15,https://www.ltts.com/,180,90,0,0,90,0,90,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=90, 401/403/429=90)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,16,https://investors.sylvamo.com | www.sylvamo.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,17,https://www.arcelikglobal.com/,225,206,0,187,3,16,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,18,https://amwater.com | ir.amwater.com | www.amwater.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,19,https://www.amot.co.il/,2,1,0,0,1,0,1,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=1, 401/403/429=1)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,20,https://www.goldfields.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,21,https://fmgloballogistics.listedcompany.com | optimax.listedcompany.com | sealink.listedcompany.com | spb.listedcompany.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,22,https://www.ashtrom.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,23,https://endeavourgroup.com.au | www.endeavourgroup.com.au/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,24,https://www.globalworth.com/,298,164,12,18,32,102,14,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,25,https://advancedmaterials.jamescropper.com | jamescropper.com | www.jamescropper.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,26,https://www.ttinvestorrelations.com/,111,89,36,31,1,21,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,27,https://esg.asseco.com | inwestor.asseco.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,28,https://www.spvi.co.th/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,29,https://www.rubis.fr/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,30,https://www.ten.com/,209,197,21,164,0,12,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,31,https://www.coeur.com/,53,39,0,25,0,14,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,32,https://novagold.com | www.novagold.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,33,https://www.rcfltd.com/,208,185,117,45,8,15,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,34,https://www.bluestarindia.com/,123,72,0,21,41,10,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,35,https://nyfosa.se | www.nyfosa.se/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,36,https://www.gruppoacea.it/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,37,https://eng.gruppohera.it/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,38,https://www.arkopetroleum.com/,49,39,0,29,1,9,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,39,https://apps.idbibank.in | www.idbibank.in/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,40,https://rfindustries.com/,87,44,0,1,8,35,8,0,unknown (no RUN_SUMMARY in output),BLOCKED,mostly blocked responses (8 of 9 requests were 401/403/429),48248637827
+2026-12-09 07:41:10 UTC,seeds_1,41,https://www.fp-group.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,42,https://kfh.com | www.kfh.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,43,https://www.publicbankgroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,44,https://www.trin.net/,32,28,0,24,1,3,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,45,https://investor-th.prinsiri.com | www.prinsiri.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,46,https://rfafinancial.ca/,91,55,0,19,25,11,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,47,https://esg.santander.pl | www.santander.pl/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,48,https://chandra-asri.com | www.chandra-asri.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,49,https://eqb.investorroom.com | eqbank.investorroom.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,50,https://www.biomerieux.com/,175,161,60,84,4,10,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,51,https://investor.exxaro.com | www.exxaro.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,52,https://www.gromutual.com/,36,24,0,12,7,5,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,53,https://iq.com.qa | www.iq.com.qa/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,54,https://www.southgobi.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,55,https://www.timeout.com/,39,27,0,15,4,8,1,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,56,https://evolutionmining.com.au/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,57,https://about.hyatt.com | investors.hyatt.com | www.hyatt.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,58,https://online.fibi.co.il/,2,1,0,0,1,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,59,https://www.schroders.com/,952,940,15,594,1,11,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,60,https://www.ttyatirimciiliskileri.com.tr/,33,17,1,0,0,16,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,61,https://ir.chartnexus.com | ir2.chartnexus.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,62,https://www.etteplan.com/,179,151,0,123,0,28,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,63,https://fitlifebrands.com/,9,7,0,5,2,0,1,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,64,https://masangroup.com | www.masangroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,65,https://nalcoindia.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,66,https://www.quebecor.com/,27,14,0,1,0,13,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,67,https://www.jagb.com.my/,29,15,0,1,10,4,10,0,unknown (no RUN_SUMMARY in output),BLOCKED,mostly blocked responses (10 of 11 requests were 401/403/429),48248637827
+2026-12-09 07:41:10 UTC,seeds_1,68,https://www.keyera.com/,226,195,14,153,7,24,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,69,https://www.mtgibsoniron.com.au/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,70,https://www.hkfoods.com/,160,148,34,102,0,12,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,71,https://www.malee.co.th/,14,11,0,8,3,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,72,https://company.marimekko.com/,107,88,15,53,6,13,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,73,https://metacon.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,74,https://alliedreit.com/,64,48,27,5,0,16,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,75,https://astralasia.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,76,https://www.bumiresources.com/,29,21,0,13,1,7,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,77,https://investor.caretrustreit.com/,48,30,0,12,1,17,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,78,https://www.dnex.com.my/,103,95,6,79,1,7,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,79,https://www.elecon.com/,94,47,0,0,0,47,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,80,https://www.enka.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,81,https://www.hapag-lloyd.com/,2,1,0,0,1,0,1,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=1, 401/403/429=1)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,82,https://www.kap.org.tr/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,83,https://muiproperties.com.my/,38,26,0,14,10,2,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,84,https://mycronsteel.com | www.mycronsteel.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,85,https://lipetsk.nlmk.com | nlmk.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,86,https://www.pradagroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,87,https://www.twentyfouram.com/,211,121,1,30,54,36,50,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,88,https://tancoholdings.com | www.tancoholdings.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,89,https://www.asiasealink.com/,48,47,10,28,0,1,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,90,https://investors.brinker.com | www.brinker.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,91,https://www.electroluxprofessionalgroup.com/,155,140,83,41,1,14,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,92,https://hss.iamgold.com | www.iamgold.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,93,https://ir.rayonier.com | www.rayonier.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,94,https://www.blueowlcapitalcorporation.com/,86,77,23,42,2,7,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,95,https://investors.investarbank.com | www.investarbank.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,96,https://www.mrcb.com.my/,2,1,0,0,1,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,97,https://ir.senheng.com | senheng.com | www.senheng.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,98,https://ao.dk/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,99,https://www.atlantasanad.ma/,6,4,0,2,0,2,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,100,https://investors.essexapartmenthomes.com/,85,56,20,6,8,21,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,101,https://ghcl.co.in/,79,40,0,1,27,12,27,0,unknown (no RUN_SUMMARY in output),BLOCKED,mostly blocked responses (27 of 28 requests were 401/403/429),48248637827
+2026-12-09 07:41:10 UTC,seeds_1,102,https://www.hindustancopper.com/,194,140,40,19,4,50,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,103,https://www.jindal.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,104,https://ir.navitassemi.com | navitassemi.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,105,https://www.pollardbanknote.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,106,https://www.sbicard.com/,186,113,14,26,58,15,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,107,https://www.seeitplc.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,108,https://www.shyammetalics.com/,22,19,0,16,0,3,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,109,https://taliworks.com.my/,46,33,4,13,7,6,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,110,https://www.technotrans.com/,65,48,14,17,1,16,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,111,https://www.vestjyskbank.dk/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,112,https://investor.regeneron.com | www.regeneron.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,113,https://aecom.com | infrastructure.aecom.com | investors.aecom.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,114,https://www.mymesra.com.my/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,115,https://www.gabriel.dk/,102,73,6,38,0,29,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,116,https://www.troax.com/,147,122,27,64,0,25,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,117,https://www.avon-technologiesplc.com/,77,51,7,18,8,18,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,118,https://www.azelis.com/,73,56,0,39,2,15,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,119,https://esg.eqt.com | ir.eqt.com | www.eqt.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,120,https://www.cropenergies.com/,28,25,8,14,2,1,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,121,https://aubn.q4ir.com | financialinstitutionsinc.q4ir.com | oconeefederal.q4ir.com | qcrh.q4ir.com | stockyardsbancorp.q4ir.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,122,https://www.unitechgroup.com/,444,248,58,2,14,182,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,123,https://acarix.com | www.acarix.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,124,https://www.greenlandscaping.com/,268,134,0,0,0,134,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,125,https://investors.rategain.com | rategain.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,126,https://supplierportal.spacex.com | www.spacex.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,127,https://www.alokind.com/,29,21,8,5,8,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,128,https://ir.ayalaland.com.ph | www.ayalaland.com.ph/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,129,https://www.capitala.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,130,https://www.capitalpower.com/,106,75,16,26,5,26,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,131,https://ctp.eu/,143,111,1,78,4,28,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,132,https://uk.dunigroup.com | www.dunigroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,133,https://ir.hellofreshgroup.com | www.hellofreshgroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,134,https://narfgroup.com/,16,13,0,10,0,3,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,135,https://orellfuessli.com | www.orellfuessli.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,136,https://www.petershillpartners.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,137,https://www.pnbhousing.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,138,https://siyaram.com | www.siyaram.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,139,https://www.uchi.net/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,140,https://www.yapikrediinvestorrelations.com/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,141,https://www.boohooplc.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,142,https://www.lotusbakeries.com/,65,43,15,6,4,18,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,143,https://investor.skistar.com | www.skistar.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,144,https://imperialmetals.com | www.imperialmetals.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,145,https://birchcliffenergy.com | www.birchcliffenergy.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,146,https://investors.alliantenergy.com | www.alliantenergy.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,147,https://www.crombie.ca/,40,20,0,0,0,20,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,148,https://spandanasphoorty.com | www.spandanasphoorty.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,149,https://octopusinvestments.com/,99,59,5,14,31,9,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,150,https://investor.eliagroup.eu | www.eliagroup.eu/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,151,https://www.franco-nevada.com/,57,35,0,13,4,18,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,152,https://mondenissin.com | sustainability.mondenissin.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,153,https://ninetyone.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,154,https://corporate.samsonite.com/,105,65,13,12,12,28,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,155,https://www.acrow.com.au/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,156,https://www.arank.com.my/,10,9,0,8,0,1,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,157,https://www.asianpac.com.my/,45,30,0,15,8,7,8,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,158,https://www.atmosenergy.com | www.investors.atmosenergy.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,159,https://www.atria.com/,145,136,24,103,2,7,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,160,https://azrieligroup.com | www.azrieligroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,161,https://biesse.com/,392,356,144,227,30,6,17,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,162,https://www.bridgepointgroup.com/,72,36,0,0,0,36,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,163,https://www.compugates.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,164,https://evolutionmining.com/,472,282,20,43,162,28,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,165,https://www.medallion.com/,19,13,0,7,0,6,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,166,https://www.rbi.com/,80,73,0,66,1,6,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,167,https://www.sabic.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,168,https://sbcgroup.com.my/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,169,https://severstal.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,170,https://m.turkcell.com.tr | www.turkcell.com.tr/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,171,https://www.margunenerji.com.tr/,23,15,0,7,0,8,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,172,https://www.acclimited.com/,196,173,70,50,3,20,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,173,https://genasys.com | investors.genasys.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,174,https://www.avon-protection-plc.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,175,https://ir.cfindustries.com | sustainability.cfindustries.com | www.cfindustries.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,176,https://eeii.ch | www.eeii.ch/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,177,https://expworldholdings.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,178,https://investors.fico.com | www.fico.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,179,https://nuclearelectrica.ro | www.nuclearelectrica.ro/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,180,https://www.hfcl.com/,51,34,0,17,2,15,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,181,https://ir.interdigital.com | www.interdigital.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,182,https://www.mgx.com.au/,542,533,405,19,0,9,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,183,https://investors.o-i.com | www.o-i.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,184,https://www.stockmanngroup.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,185,https://www.vaibhavglobal.com/,2,1,0,0,1,0,1,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=1, 401/403/429=1)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,186,https://investor.aac-clyde.space/,1,1,0,1,0,0,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,187,https://www.adesso-group.de/,15,8,0,1,0,7,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,188,https://assuredguaranty.com/,127,91,17,35,0,36,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,189,https://docs.blueowl.com | ir.blueowl.com | www.blueowl.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,190,https://www.byggma.com/,64,40,5,11,0,24,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,191,https://www.cegedim.com/,91,58,17,4,1,32,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,192,https://global.coltene.com | invest.coltene.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,193,https://www.debenhamsgroup.com/,42,34,0,26,0,8,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,194,https://www.digi.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,195,https://www.eurospan.com.my/,26,21,10,6,0,5,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,196,https://www.harbour.com.my/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,197,https://htgrp.com.my/,21,20,9,10,0,1,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,198,https://investors.irtliving.com | www.irtliving.com/,2,1,0,0,0,1,0,0,unknown (no RUN_SUMMARY in output),BLOCKED,"no page loaded successfully (failed=0, 401/403/429=0)",48248637827
+2026-12-09 07:41:10 UTC,seeds_1,199,https://www.jollibee.com.ph/,32,21,0,10,1,10,1,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
+2026-12-09 07:41:10 UTC,seeds_1,200,https://www.kimhin.com.my/,28,19,7,3,0,9,0,0,unknown (no RUN_SUMMARY in output),COMPLETED,queue exhausted,48248637827
